@@ -6,11 +6,9 @@
 final_list = [10, -5, 20, -8, 0, 15]
 
 def replace_negative_number(updated_list):
-    for f in updated_list:
-        if f <0:
-           #print(updated_list.index(f))
-           #updated_list.index(f) = 0
-    return updated_list
+    for f in range (0,len(final_list)):
+        if final_list[f]<0:
+            final_list[f]=0
+    return final_list          
+print(replace_negative_number(final_list) )
 
-replace_negative_number(final_list) 
-print(final_list)
