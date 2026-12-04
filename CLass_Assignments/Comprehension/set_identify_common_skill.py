@@ -6,6 +6,5 @@
 skills1 = ['Python', 'SQL', 'Excel', 'python']
 skills2 = ['sql', 'Power BI', 'PYTHON']
 
-output = set(skills1.union(skills2))
-
+output ={}
 print(output)  
