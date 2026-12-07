@@ -1,0 +1,9 @@
+# Return only the stock quantities that are greater than zero.
+# Input:  [0, 15, 0, 8, 20, 0]
+# Output: [15, 8, 20]
+
+input = [0, 15, 0, 8, 20, 0]
+
+output = list(filter(lambda i: i > 0, input))
+
+print(output)  

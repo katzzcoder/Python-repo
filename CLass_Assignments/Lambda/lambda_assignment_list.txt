@@ -1,0 +1,80 @@
+Q1. Salary Increment
+Increase every employee's salary by 15%. Return the updated
+list of salaries.
+Input:  [20000, 30000, 45000, 50000]
+Output: [23000, 34500, 51750, 57500]
+
+Q2. Student Result
+Return 'Pass' for marks of 40 or above and 'Fail' otherwise.
+Input:  [35, 67, 28, 90, 40, 55]
+Output: ['Fail', 'Pass', 'Fail', 'Pass', 'Pass', 'Pass']
+
+Q3. Extract Positive Numbers
+Return only numbers greater than zero.
+Input:  [-10, 25, -5, 0, 30, -15, 45]
+Output: [25, 30, 45]
+
+Q4. Calculate GST
+Add 18% GST to every product price and return the final prices.
+Input:  [100, 500, 1000, 2000]
+Output: [118, 590, 1180, 2360]
+
+Q5. Eligible Voters
+Return only ages that are 18 or above.
+Input:  [12, 18, 25, 16, 35, 17, 60]
+Output: [18, 25, 35, 60]
+
+Q6. Delivery Charges
+Add a delivery charge of 50 to each order costing less than 500.
+For orders costing 500 or more, keep the original amount.
+Input:  [200, 500, 350, 800, 100]
+Output: [250, 500, 400, 800, 150]
+
+Q7. Long Names
+Return only names containing more than five characters.
+Input:  ['Amit', 'Priyanka', 'Rahul', 'Sneha', 'Anjali']
+Output: ['Priyanka', 'Anjali']
+
+Q8. Overtime Payment
+Employees receive 500 extra if they work more than 8 hours.
+For each employee, return 500 if eligible, otherwise return 0.
+Input:  [7, 9, 8, 12, 6, 10]
+Output: [0, 500, 0, 500, 0, 500]
+
+Q9. Replace Negative Numbers
+Replace every negative number with 0. Keep all other numbers unchanged.
+Input:  [10, -5, 20, -8, 0, 15]
+Output: [10, 0, 20, 0, 0, 15]
+
+Q10. Temperature Conversion
+Convert each temperature from Celsius to Fahrenheit.
+Formula: Fahrenheit = (Celsius * 9 / 5) + 32
+Input:  [0, 10, 25, 30, 100]
+Output: [32, 50, 77, 86, 212]
+
+Q11. Total Shopping Bill
+Accept a list of product prices and return the total bill amount.
+Input:  [250, 400, 150, 700]
+Output: 1500
+
+Q12. Available Products
+Return only the stock quantities that are greater than zero.
+Input:  [0, 15, 0, 8, 20, 0]
+Output: [15, 8, 20]
+
+Q13. Highest Product Price
+Accept a list of product prices and return the highest price.
+Input:  [450, 1200, 750, 2500, 900]
+Output: 2500
+
+Q14. Late Payment Penalty
+Add a penalty of 100 to each outstanding bill above 1000.
+Keep bills of 1000 or less unchanged.
+Input:  [500, 1500, 1000, 2200, 800]
+Output: [500, 1600, 1000, 2300, 800]
+
+Q15. Total Deposit Amount
+Positive amounts are deposits, negative amounts are withdrawals,
+and zero means no transaction. Return the total of deposits only.
+Input:  [1000, -500, 2000, -300, 1500, 0]
+Output: 4500

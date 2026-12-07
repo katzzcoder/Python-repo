@@ -4,6 +4,6 @@
 
 input = ['Python', 'SQL', 'Excel', 'Data', 'AI', 'Cloud', 'L']
 
-output = {len(i) for i in input }
+output = len(i) for i in input }
 
 print(output)  

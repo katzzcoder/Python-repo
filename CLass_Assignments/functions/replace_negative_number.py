@@ -1,0 +1,16 @@
+# Replace every negative number with 0. Keep all other numbers unchanged.
+# Input:  [10, -5, 20, -8, 0, 15]
+# Output: [10, 0, 20, 0, 0, 15]
+
+
+final_list = [10, -5, 20, -8, 0, 15]
+
+def replace_negative_number(updated_list):
+    for f in range (0,len(final_list)):
+        if final_list[f]<0:
+            final_list[f]=0
+    return final_list          
+print(replace_negative_number(final_list) )
+
+
+

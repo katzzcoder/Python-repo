@@ -1,0 +1,65 @@
+Q1. Filter Numbers Based on Multiple Conditions
+Extract numbers divisible by 3 or 5, but not both.
+Input:  [3, 5, 10, 12, 15, 18, 25, 30, 7]
+Output: [3, 5, 10, 12, 18, 25]
+
+Q2. Normalize Customer Names
+Remove leading and trailing spaces from each name, convert it to title case and exclude empty names.
+Input:  ['  rahul ', '', 'PRIYA', ' amit ', '   ', 'neha']
+Output: ['Rahul', 'Priya', 'Amit', 'Neha']
+
+Q3 Classify Transaction Amounts
+Assign 'Credit' for positive amounts, 'Debit' for negative amounts and 'No Transaction' for zero.
+Input:  [500, -200, 0, 1500, -750, 0]
+Output: ['Credit', 'Debit', 'No Transaction', 'Credit', 'Debit', 'No Transaction']
+
+Q4. Extract Valid Product Codes
+Keep only codes that start with 'PRD' and have exactly seven characters.
+Input:  ['PRD1001', 'ABC2001', 'PRD12', 'PRD2005', 'PRD12345']
+Output: ['PRD1001', 'PRD2005']
+
+Q5 Calculate Overtime Pay
+Employees working more than 40 hours receive Rs. 250 for each extra hour. Others receive zero overtime pay.
+Input:  [38, 45, 40, 52, 35, 43]
+Output: [0, 1250, 0, 3000, 0, 750]
+
+SECTION  - SET COMPREHENSION
+
+Q6. Extract Unique Valid Cities
+Remove surrounding spaces, convert city names to title case and exclude empty entries.
+Input:  ['Mumbai', ' mumbai ', 'DELHI', '', 'Pune', 'delhi', '   ']
+Output: {'Mumbai', 'Delhi', 'Pune'}
+
+Q7. Identify Common Skills
+Find unique skills that appear in both lists, ignoring letter case. Use set comprehension; do not use the intersection() method.
+Input:  skills1 = ['Python', 'SQL', 'Excel', 'python']
+        skills2 = ['sql', 'Power BI', 'PYTHON']
+Output: {'python', 'sql'}
+
+Q8. Unique Word Lengths
+Find the unique lengths of words containing at least one vowel (a, e, i, o, u; ignore case).
+Input:  ['Python', 'SQL', 'Excel', 'Data', 'AI', 'Cloud', 'ML']
+Expected output: {2, 4, 5}
+
+SECTION - DICTIONARY COMPREHENSION
+
+Q9. Student Grade Classification
+Assign 'Distinction' for marks >= 75, 'Pass' for marks >= 40 but below 75, and 'Fail' otherwise.
+Input:  {'Amit': 78, 'Neha': 39, 'Priya': 65, 'John': 75, 'Riya': 40}
+Output: {'Amit': 'Distinction', 'Neha': 'Fail', 'Priya': 'Pass', 'John': 'Distinction', 'Riya': 'Pass'}
+
+Q10. Calculate Inventory Value
+Each product has a tuple containing (unit price, quantity). Calculate total inventory value for each product, excluding products with zero quantity.
+Input:  {'Pen': (10, 50), 'Book': (80, 12), 'Bag': (600, 0), 'Pencil': (5, 100)}
+Output: {'Pen': 500, 'Book': 960, 'Pencil': 500}
+
+Q11. Count Character Frequency
+Create a dictionary containing each unique character and its frequency in the given word.
+Input:  'banana'
+Output: {'b': 1, 'a': 3, 'n': 2}
+Note: Dictionary key order may vary.
+
+Q12. Calculate Employee Performance Gap
+Each employee has a tuple containing (actual sales, target sales). Include only employees who missed their targets and store the shortfall for each.
+Input:  {'Amit': (45000, 50000), 'Neha': (62000, 60000), 'Priya': (38000, 50000), 'John': (50000, 50000)}
+Output: {'Amit': 5000, 'Priya': 12000}

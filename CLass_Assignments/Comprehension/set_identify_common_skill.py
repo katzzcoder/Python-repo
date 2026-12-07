@@ -6,5 +6,11 @@
 skills1 = ['Python', 'SQL', 'Excel', 'python']
 skills2 = ['sql', 'Power BI', 'PYTHON']
 
-output ={}
-print(output)  
+skills1_lower = {skill.lower() for skill in skills1}
+print(skills1_lower)
+skills2_lower = {skill.lower() for skill in skills2}
+print(skills2_lower)
+Output = {i for i in skills1_lower if i in skills2_lower}
+
+print(Output) 
+
